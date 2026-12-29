@@ -4,7 +4,7 @@
 
 **Solo development · Unity 6 · Windows · FPS roguelike**
 
-[Download the demo on itch.io](https://bleir.itch.io/redshift) · [Gameplay and screenshots](https://ataguler.com/redshift-en.html)
+[Get the demo on itch.io](https://bleir.itch.io/redshift) · [Gameplay and screenshots](https://ataguler.com/redshift-en.html)
 
 A research base on Mars has fallen. Your health drains every second and a kill buys you more time. Staying in cover can cost you the run.
 
@@ -12,22 +12,29 @@ A research base on Mars has fallen. Your health drains every second and a kill b
 
 - **Carry speed.** Slide into a jump and keep moving through the next corridor.
 - **Spend health.** The sacrifice shot trades part of your remaining life for a stronger attack. A miss leaves less time to recover.
-- **Build for the next sector.** Choose a weapon modifier or an ability after each sector.
+- **Build for the next sector.** After each of the first four sectors you take one card: movement, weapon or arm.
 
-## In the demo
+## In the demo (v0.2.2)
 
-- **Four sectors:** Quarantine Wing, Reactor Core, The Excavation and Departure Hangar, plus a tutorial and a weapon test range.
-- **Four weapons:** a precision revolver, a kinetic hand cannon that throws you around, a gravity gun, and a living machine gun that turns enemies on each other.
-- **Curses:** reach a kill count and you are offered a dangerous trade.
+- **Five sectors:** Quarantine Wing, Reactor Core, The Excavation, Departure Hangar and Deep Transit, plus a tutorial and a firing range.
+- **Twelve playstyle cards.** Dash in mid-air, hook yourself to a wall, make the enemies you kill burst, or send a shot back with your elbow.
+- **Two guns in a run:** a precision revolver, and a shotgun whose sacrifice shot throws you across the room. A gravity gun and a living machine gun are on the firing range.
+- **Curses:** kill enough in a sector and you are offered a dangerous trade. You can always walk past it.
+- **The first boss, The Stowaway,** at the end of the fifth sector.
+- **Retry the sector after a death** with the same cards. The time you lost stays on the clock.
 - Rebindable keys, gamepad support, English and Turkish.
+
+![One card of each kind after a sector: movement, weapon, arm](images/playstyle-cards.jpg)
+
+![Curses: two within reach, one still locked](images/curses.jpg)
+
+Clear one room with the revolver, then try closing the distance with a slide before firing a sacrifice shot. Watch how the time between kills changes what you can afford to spend.
 
 ![Departure Hangar, the fourth sector](images/departure-hangar.jpg)
 
-Clear one room with the pistol, then try closing the distance with a slide before firing a sacrifice shot. Watch how the time between kills changes what you can afford to spend.
+## Sector 05: Deep Transit
 
-## In development: Deep Transit
-
-The fifth sector takes place aboard the cargo ship you escape on. It is playable in the development build and is **not in the demo yet**.
+The fifth sector takes place aboard the cargo ship you escape on.
 
 ![The maintenance duct](images/deep-transit-duct.jpg)
 
@@ -36,9 +43,13 @@ The fifth sector takes place aboard the cargo ship you escape on. It is playable
 
 ![The Stowaway](images/deep-transit-stowaway.jpg)
 
-- **The first boss, The Stowaway.** Three phases. Slide under its sweeps, jump the shock ring of a slam and keep moving when bone spikes rise. Shoot the glowing sacs on its arms: they burst, hurt it and give you life.
+- **The Stowaway.** Slide under its sweeps, jump the shock ring of a slam and keep moving when bone spikes rise. Shoot the glowing sacs on its arms: they burst, hurt it and give you life. At half its life the lamps go out and it bursts open.
 
 ![The bridge, with the Moon ahead](images/deep-transit-bridge.jpg)
+
+## In development
+
+The sectors after the first boss. The gravity gun and the living machine gun are planned to join the run there.
 
 [Development notes](https://ataguler.com/devlog-en.html) · [More games](https://ataguler.com/index-en.html)
 
